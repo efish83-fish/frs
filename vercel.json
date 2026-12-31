@@ -16,6 +16,11 @@
       "source": "/why-leaks-happen",
       "destination": "/#case-studies",
       "permanent": true
+    },
+    {
+      "source": "/case-studies",
+      "destination": "/#case-studies",
+      "permanent": true
     }
   ]
 }

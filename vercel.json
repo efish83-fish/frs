@@ -1,1 +1,21 @@
-{ "cleanUrls": true, "trailingSlash": false }
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/#about",
+      "permanent": true
+    },
+    {
+      "source": "/the-system",
+      "destination": "/#process",
+      "permanent": true
+    },
+    {
+      "source": "/why-leaks-happen",
+      "destination": "/#case-studies",
+      "permanent": true
+    }
+  ]
+}
